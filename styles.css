@@ -1,97 +1,254 @@
-*{
-    margin:0;
-    padding :0;
-    background-color: white;
-    box-sizing:border-box;
-    font-family:sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Lato:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #d4af37; /* Gold */
+    --secondary-color: #333; /* Dark Gray */
+    --accent-color: #f4e1e1; /* Soft Pink */
+    --white-color: #fff;
+    --font-primary: 'Cormorant Garamond', serif;
+    --font-secondary: 'Lato', sans-serif;
 }
 
-.header{
-   width:100%;
-   height:160px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.header img{
-    height:160px;
-    width:160px;
+
+body {
+    font-family: var(--font-secondary);
+    background-color: var(--white-color);
+    color: var(--secondary-color);
 }
-.header form{
-    margin-top:60px;
-    margin-left:160px;
-}
-.company h1{
-    margin-left:70px
-}
-.navbar{
-    display:flex;
+
+.header {
+    background-color: var(--white-color);
+    padding: 20px 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    display: flex;
     justify-content: space-between;
     align-items: center;
-    color:white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
-.items ul li{
-    display:inline-flex;
-    list-style:none;
-    margin-right:20px;
+.carousel-fade .carousel-item {
+    transition: opacity .6s ease-in-out;
 }
-.banner{
-   width:100%;
-   height:200px; 
-}
-.banner img{
-    width:100%;
-    height:200px;
-}
-.collection{
-   width:100%;
-   height:250px;
-   align-content: center;
-}
-.collection h2{
-    text-align:center;
-    padding-bottom:20px;
-}
-.collection ul li{
-    list-style:none;
-    display: inline-flex;
-    height:150px;
-}
-.collection ul li:hover{
-    transform: scale(1.2);
-}
-.collection ul{
+
+.company {
+    display: flex;
     align-items: center;
-    position: relative;
 }
-.collection span{
-    position:absolute;
-     top:150px;
-     margin-left:130px;
+
+.logo {
+    width: 60px;
+    height: auto;
+    margin-right: 15px;
 }
-.collection ul li img{
-    margin-left: 200px;
-    margin-left: 90px;
-    padding:10px;
-    border:1px solid black;
+
+.company h1 {
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    color: var(--primary-color);
 }
-.trending{
-   width:100%;
-   height:300px; 
+
+.navbar {
+    display: flex;
+    align-items: center;
 }
-.trending h2{
+
+.navbar .items ul {
+    list-style: none;
+}
+
+.navbar .items ul li {
+    display: inline-block;
+    margin-left: 30px;
+}
+
+.navbar .items ul li a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar .items ul li a:hover {
+    color: var(--primary-color);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.search-bar input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    border: 1px solid var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #c5a22a; /* Darker gold */
+}
+
+.carousel {
+    height: 400px;
+    margin-bottom: 30px;
+}
+
+.carousel-inner img {
+    object-fit: cover;
+    height: 400px;
+}
+
+.collection, .trending {
+    padding: 50px;
     text-align: center;
-    padding-top:20px;
-    padding-bottom:20px;
 }
-.trending div ul li{
-    list-style-type: none;
-    display: inline-block;    
+
+.collection h2, .trending h2 {
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--primary-color);
 }
-.trending div ul li img{
-    width:200px;
-    height:250px;
+
+.collection-grid, .trending-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
 }
-.footer-section{
-    margin-top:40px;
-   width:100%;
-   height:80px;
+
+.collection-item, .trending-item {
+    background-color: var(--accent-color);
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow: 0.3s ease;
+    position : relative;
+    overflow : hidden;
+}
+
+.collection-item:hover, .trending-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.collection-item .overlay, .trending-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.collection-item:hover .overlay, .trending-item:hover .overlay {
+    opacity: 1;
+}
+
+.overlay .btn {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.overlay .btn:hover {
+    background-color: #c5a22a; /* Darker gold */
+}
+
+.collection-item img, .trending-item img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.collection-item span {
+    font-weight: 500;
+}
+
+.footer-section {
+    background-image: linear-gradient(to right, #434343 0%, black 100%);
+    color: var(--white-color);
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.associate, .policy {
+    margin-top: 20px;
+}
+
+.footer-section h4 {
+    font-family: var(--font-primary);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.footer-section h5 {
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.footer-section h5:hover {
+    color: var(--primary-color);
+}
+
+.subscribe {
+    text-align: center;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.subscribe-form input {
+    padding: 10px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    width: 250px;
+}
+
+.subscribe-form button {
+    padding: 10px 20px;
+    border: 1px solid var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+    background-color: #c5a22a; /* Darker gold */
 }

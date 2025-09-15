@@ -5,84 +5,138 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Riddhi Siddhi Jewels</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
 </head>
 <body>
     <div class="header">
-         <!-- <img src="source/logo.png"> -->
-         <div class="navbar">
-            <div class="company">
-                <h1>Riddhi Siddhi Jewels</h1>
-            </div>
+        <div class="company">
+            <img src="source/logo.png" alt="Riddhi Siddhi Jewels Logo" class="logo">
+            <h1>Riddhi Siddhi Jewels</h1>
+        </div>
+        <div class="navbar">
             <div class="items">
                 <ul>
-                    <li>Gold</li>
-                    <li>Earrings</li>
-                    <li>Rings</li>
-                    <li>Collection</li>
-                    <li>Daily Wear</li>
-                    <li>Wedding</li>
-                    <li>More...</li>
+                    <li><a href="#">Gold</a></li>
+                    <li><a href="#">Earrings</a></li>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Collection</a></li>
+                    <li><a href="#">Daily Wear</a></li>
+                    <li><a href="#">Wedding</a></li>
+                    <li><a href="#">More...</a></li>
                 </ul>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search...">
+                <button type="submit">Search</button>
             </div>
          </div>
     </div>
-    <div class="banner">
-       <div>
-        <img src="banner/images.jpg" alt="offer banner">
-       </div>
+    <div id="carouselExampleIndicators" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="banner/download.jpg" class="d-block w-100" alt="offer banner">
+            </div>
+            <div class="carousel-item">
+                <img src="banner/images (1).jpg" class="d-block w-100" alt="offer banner">
+            </div>
+            <div class="carousel-item">
+                <img src="banner/images.jpg" class="d-block w-100" alt="offer banner">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
     </div>
     <div class="collection">
         <h2>Discover Our Collection</h2>
-        <ul>
-       <li> <img src="categories/download (1).jpg">
-        <span>Earrings</span>
-        </li>
-        <li>
-        <img src="categories/download.jpg">
-        <span>Hand Bags</span>
-        </li>
-        <li>
-        <img src="categories/download (2).jpg">
-        <span>Necklace</span>
-        </li>
-        <li>
-        <img src="categories/download (3).jpg">
-        <span>Bangles</span>
-        </li>
-        <li>
-        <img src="categories/download (4).jpg">
-        <span>Rings</span>
-        </li>
-        <li>
-        <img src="categories/download (5).jpg">
-        <span>Mangalsutras</span>
-        </li>
-        </ul>
+        <div class="collection-grid">
+            <div class="collection-item">
+                <img src="categories/download (1).jpg">
+                <span>Earrings</span>
+                <div class="overlay">
+                    <button class="btn">View</button>
+                </div>
+            </div>
+            <div class="collection-item">
+                <img src="categories/download.jpg">
+                <span>Hand Bags</span>
+                <div class="overlay">
+                    <button class="btn">View</button>
+                </div>
+            </div>
+            <div class="collection-item">
+                <img src="categories/download (2).jpg">
+                <span>Necklace</span>
+                <div class="overlay">
+                    <button class="btn">View</button>
+                </div>
+            </div>
+            <div class="collection-item">
+                <img src="categories/download (3).jpg">
+                <span>Bangles</span>
+                <div class="overlay">
+                    <button class="btn">View</button>
+                </div>
+            </div>
+            <div class="collection-item">
+                <img src="categories/download (4).jpg">
+                <span>Rings</span>
+                <div class="overlay">
+                    <button class="btn">View</button>
+                </div>
+            </div>
+            <div class="collection-item">
+                <img src="categories/download (5).jpg">
+                <span>Mangalsutras</span>
+                <div class="overlay">
+                    <button class="btn">View</button>
+                </div>
+            </div>
+        </div>
     </div>
     <div class="trending">
-         <h2> Trending Looks </h2> 
-         <div>
-            <ul>
-                <li> <img src="trending looks/download (1).jpg"></li>
-                <li> <img src="trending looks/download (2).jpg"></li>
-                <li> <img src="trending looks/download (3).jpg"></li>
-                <li> <img src="trending looks/download (4).jpg"></li>
-                <li> <img src="trending looks/download (5).jpg"></li>
-                <li> <img src="trending looks/download (6).jpg"></li>
-                <li> <img src="trending looks/download.jpg"></li>
-                <!-- <li> <img src="trending looks/images (1).jpg"></li>
-                <li> <img src="trending looks/images (3).jpg"></li> -->
-            </ul>
+         <h2>Trending Looks</h2> 
+         <div class="trending-grid">
+            <div class="trending-item"><img src="trending looks/download (1).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/download (2).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/download (3).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/download (4).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/download (5).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/download (6).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/download.jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/images (1).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/images (2).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/images (3).jpg"><div class="overlay"><button class="btn">View</button></div></div>
+            <div class="trending-item"><img src="trending looks/images.jpg"><div class="overlay"><button class="btn">View</button></div></div>
          </div>
     </div>  
 
  <div class="footer-section">
+    <div class="subscribe">
+        <h4>STAY IN THE LOOP</h4>
+        <div class="subscribe-form">
+            <input type="email" placeholder="Your email address">
+            <button type="submit">Subscribe</button>
+        </div>
+    </div>
   <div class="associate">
- <h4>ASSOCIATE WITH US</h4>
- <h5>Contact us</h5>
- <h5>Blog</h5>
- <h5>About us</h5>
- <h5></h5>
+     <h4>ASSOCIATE WITH US</h4>
+     <h5>Contact us</h5>
+     <h5>Blog</h5>
+     <h5>About us</h5>
   </div>
   <div class="policy">
     <h4>PRIVACY MATTERS</h4>
@@ -93,5 +147,6 @@
     <h5>Grievance</h5>
   </div>
  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
 </body>
 </html>
