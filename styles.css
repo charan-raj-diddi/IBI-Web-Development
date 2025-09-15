@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding :0;
+    background-color: white;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+.header{
+   width:100%;
+   height:160px;
+}
+.header img{
+    height:160px;
+    width:160px;
+}
+.header form{
+    margin-top:60px;
+    margin-left:160px;
+}
+.company h1{
+    margin-left:70px
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color:white;
+}
+
+.items ul li{
+    display:inline-flex;
+    list-style:none;
+    margin-right:20px;
+}
+.banner{
+   width:100%;
+   height:200px; 
+}
+.banner img{
+    width:100%;
+    height:200px;
+}
+.collection{
+   width:100%;
+   height:250px;
+   align-content: center;
+}
+.collection h2{
+    text-align:center;
+    padding-bottom:20px;
+}
+.collection ul li{
+    list-style:none;
+    display: inline-flex;
+    height:150px;
+}
+.collection ul li:hover{
+    transform: scale(1.2);
+}
+.collection ul{
+    align-items: center;
+    position: relative;
+}
+.collection span{
+    position:absolute;
+     top:150px;
+     margin-left:130px;
+}
+.collection ul li img{
+    margin-left: 200px;
+    margin-left: 90px;
+    padding:10px;
+    border:1px solid black;
+}
+.trending{
+   width:100%;
+   height:300px; 
+}
+.trending h2{
+    text-align: center;
+    padding-top:20px;
+    padding-bottom:20px;
+}
+.trending div ul li{
+    list-style-type: none;
+    display: inline-block;    
+}
+.trending div ul li img{
+    width:200px;
+    height:250px;
+}
+.footer-section{
+    margin-top:40px;
+   width:100%;
+   height:80px;
+}
